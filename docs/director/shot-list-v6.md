@@ -71,3 +71,11 @@ Dinis: "almost perfect ... the rooftop is amazing"; drop the VOLLEYS section; le
 - **VIDEO ANALYSIS (V1) drops out of the main line** because the time is gone: the freed 2 s of VOLLEYS and the 2 s of V1 and the break are now FOOTWORK's 5.25 s plus P8's 2 s. The owner to ask Dinis: keep it dropped, or give V1 1.0 s by taking it from FOOTWORK's part 1. My advice: keep it dropped; FOOTWORK and P8 carry "he teaches" and V1's room is the weakest shot.
 - The clinics line now sits on P8 under his name (it is his own clinics, from his poster), not beside the Rocks Lane line; no date, no venue.
 - Credits and the rest as v6 and v6.1.
+
+## v6.5 (8 Dec 2026, 06:25 UTC): FOOTWORK from one clean run of V2 (proposal, waiting on Dinis)
+The owner reports v3.6's FOOTWORK part 2 (about 23.3 to 24.6 s, the crouch) has Marcelo's own head blurred in most frames and two distant figures at the net left sharp; repeated blur runs still fail on that crouch. **v3.6 is not a release candidate** (my review of it said so too early: I judged faces from small samples and missed this; reviews now include full-size checks of every frame that shows a face).
+- **My advice, option 1 of the owner's two:** use V2 0.0 to 4.7 s continuously, which is clean in every version ("posizione, un passito dietro, la riga bianca, dopo succede tutto quello"), instead of the two clips and the crouch. A hand-made frame-by-frame fix risks leaving a face or the distant figures unblurred, which costs more than it gains.
+- **Words:** POSITION, STEP BACK, THE WHITE LINE, and a fourth line for "dopo succede tutto quello", literally "after that, everything happens": THEN IT ALL HAPPENS. Each lands on the highlighted word of his own caption, as in v3.6. These are new English glosses (the approved ones were POSITION, STEP, ENTER, STRIKE): Dinis to confirm.
+- **Timing:** 20.0 to 24.7 V2 0.0 to 4.7 s, one shot (plate 6's flash over the first 0.4 s), the voice running into the quiet break; 24.7 to 25.25 a 0.55 s dip to a gold flash into the shards on the 25.25 hit over P8. If V2's clean run reaches 5.25 s, use it to 25.25 and skip the dip.
+- **Blur reminder:** Marcelo needs no blur; only other people do (the two distant figures at the net). Any blur must follow them, not his head.
+- Everything else in v6.4 stands.
