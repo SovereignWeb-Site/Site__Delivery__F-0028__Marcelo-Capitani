@@ -47,3 +47,10 @@ Dinis: "the london roof top is great ... that one on the right is pretty amazing
   - Soft at 592x710 upscaled 1.8x: fast cuts, glow and a light grain.
 - **Label and credit:** "Made by AI (background)" in frame while the rooftop shows (14.0 to 20.0); credits footer: "Backgrounds and ball effects: Higgsfield (AI-generated)". No line says the rooftop is the academy's court.
 - Everything else in v6 and v6.1 stands.
+
+## v6.3 (8 Dec 2026, 05:25 UTC): all four strokes on the rooftop (Dinis, via the owner, ~03:09Z)
+Dinis: "all four strokes on the rooftop just like they are, since this is a great way to show the power of our transformations". This **overrides v6.2's real SMASH**: OVERHEADS 12.0 to 20.0 is the London rooftop restyle throughout, SMASH, BANDEJA, VIBORA, GANCHO, each stroke once (the GANCHO at the end of the file, not the first).
+- The gold flash at the match cut on 12.0 now lands straight in the rooftop; there is no real V4 in the block. The real footage is still the base of the film elsewhere (V1, V2, V3, P-stills).
+- **SMASH slow motion:** the variant is 24 fps, so a half-speed SMASH needs interpolation. Production may try ffmpeg minterpolate or frame blending on SMASH only and judge on a sheet; if it smears, play SMASH at normal speed with a 4-frame punch on contact instead. Do not slow BANDEJA, VIBORA or GANCHO.
+- Marker: the neon ring and streak in the file; no gold halo, no freeze, in any of the four. Keep the OVERHEADS header, the glosses (the smash, the tray, the viper, the hook) and the four ticks.
+- "Made by AI (background)" in frame for the whole block (12.0 to 20.0); credits footer "Backgrounds and ball effects: Higgsfield (AI-generated)"; no line says the rooftop is the academy's court.
