@@ -36,3 +36,7 @@ These are kept from account cl-8: read them; never write there; anything else fr
 ## Dinis's answers, 8 Dec 2026 about 03:04 UTC (cl-2.services.padel-2's session)
 - "the translations are fine, yes to the clinics card, and just mention the academy like we are currently doing (I also don't know where it is)".
 - Approved on screen: bandeja (the tray), víbora (the viper), gancho (the hook); POSITION, STEP, ENTER, STRIKE; STRATEGY DEPENDS ON THE OTHERS ("La strategia dipende dagli altri"); a card CLINICS FOR JUNIORS AND ADULTS; tagline "Learn padel from a former world top 20 player"; the academy named with its crown only, no location or level claims.
+
+## Dinis on cut v3.5 (8 Dec 2026, about 03:32 UTC)
+- "Okay, this is almost perfect. So, by the way, the rooftop is amazing. ... we need to increase ... the footwork part, which is great that you have the blurring. We just need that to be another maybe more seconds, 3 to 5 seconds to actually hear him. ... It's great that the volume goes down, and I think you can get rid of all that section ... because you already have the other smashes ... if the time you save on the other one, you can get more of his voice".
+- For v3.6: VOLLEYS section out; FOOTWORK about 4.7 s of his voice (V2 0.0 to 2.5 s and 7.0 to 9.2 s; POSITION, STEP, ENTER, STRIKE).
