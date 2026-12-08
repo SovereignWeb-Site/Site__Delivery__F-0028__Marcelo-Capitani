@@ -29,3 +29,10 @@ Type: names 36 px bold, roles 28 px, footer 24 px, cream on black, inside the sa
 ## Also
 - Everything else from v5 and v5.2 stands: molten open (fix the edge crop and add the 4.25 slam, review-v2.0), the V4 section, the break line STRATEGY DEPENDS ON THE OTHERS if Dinis confirms, the glosses at 44 px.
 - **Higgsfield variations of V4 (Dinis is running them: new background, glow and flame on the ball at contact, a funkier ball):** welcome for the OVERHEADS block if his body, face and kit are untouched (background and ball effects only), the burnt-in captions survive, and every frame carries "Made by AI (background)". AI images of him are consented (consent.md), but real footage stays the base; I will judge each pick on a sheet.
+
+## v6.1 (8 Dec 2026, 05:05 UTC): Dinis's approvals, via the owner (~03:05Z)
+Dinis: "the translations are fine, yes to the clinics card, and just mention the academy like we are currently doing (I also don't know where it is)."
+- **Approved:** the glosses (the tray, the viper, the hook; POSITION, STEP, ENTER, STRIKE) and STRATEGY DEPENDS ON THE OTHERS (with "La strategia dipende dagli altri" beneath) in the break at 24.4 to 25.25.
+- **Clinics card, yes:** put it with VIDEO ANALYSIS at 22.0: two lines, VIDEO ANALYSIS (as built) and beneath it CLINICS FOR JUNIORS AND ADULTS (smaller, gold). Do not put it next to the Rocks Lane line: the clinics poster is for an event in Torino and the Rocks Lane line is a London academy, and no line may say the clinics are at Rocks Lane. No date, no venue.
+- **The academy as now:** the crown and the name, no location, level or programme claims. The credits card's Rocks Lane line stays as "Coach at Rocks Lane Padel Academy, Chiswick, London" (his poster, Dinis yes), as a line about him.
+- **Higgsfield round 2:** see higgsfield-r2-review.md (recommend the London rooftop variant for BANDEJA, VIBORA and GANCHO, with SMASH real; Dinis picks).
