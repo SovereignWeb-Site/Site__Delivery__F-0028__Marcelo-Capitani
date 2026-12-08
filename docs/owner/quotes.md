@@ -49,3 +49,4 @@
 ### Q2 round 2: V4 restyle (8 Dec 2026, 02:55 UTC)
 - Dinis asked (~02:57Z, this session) for a couple of variations of V4 with a new background and a glowing, flaming, funkier ball at contact. 480p video edit of the whole 16.6 s clip: 58 credits each (estimate_video_cost); 2 variations = 116 credits. Q2 total so far 221 of the 250 cap. Jobs and prompts: higgsfield/round-2-v4-restyle.json. AI on Marcelo: consent.md (8 Dec, about 02:36Z).
 - Results (03:03 UTC): both completed, 592x710, 16.4 s. In marcelo-media: generated/hf-r2-1-v4-stadium-flame.mp4 (last caption garbled "VIBRUA") and generated/hf-r2-2-v4-london-rooftop-neon.mp4. Shown to Dinis side by side.
+- Pick (Dinis, ~03:06Z): "the london roof top is great and note that we have Gancho repeated (which is my fault from the original video) ... but that one one the right is pretty amazing :)". Used: hf-r2-2 (London rooftop); not used: hf-r2-1 (stadium). Each stroke shown once.
