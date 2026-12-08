@@ -46,5 +46,5 @@
 - Dinis, this session (~02:41Z): "this is the version to use https://suno.com/song/0dbcdf4b-8162-43ae-a458-880545ad1e78". Take A is final; take B (downloaded by production from his words in its session, a second download credit) is not used.
 - Tagline, Dinis (~02:40Z): "Yes, that's the tagline. Learn paddle from the world's former top 20, sorry." (reply to "Learn padel from a former world top 20 player").
 
-### Q2 round 2: V4 restyle (8 Dec 2026, 02:59 UTC)
+### Q2 round 2: V4 restyle (8 Dec 2026, 02:55 UTC)
 - Dinis asked (~02:57Z, this session) for a couple of variations of V4 with a new background and a glowing, flaming, funkier ball at contact. 480p video edit of the whole 16.6 s clip: 58 credits each (estimate_video_cost); 2 variations = 116 credits. Q2 total so far 221 of the 250 cap. Jobs and prompts: higgsfield/round-2-v4-restyle.json. AI on Marcelo: consent.md (8 Dec, about 02:36Z).
