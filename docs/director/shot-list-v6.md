@@ -54,3 +54,20 @@ Dinis: "all four strokes on the rooftop just like they are, since this is a grea
 - **SMASH slow motion:** the variant is 24 fps, so a half-speed SMASH needs interpolation. Production may try ffmpeg minterpolate or frame blending on SMASH only and judge on a sheet; if it smears, play SMASH at normal speed with a 4-frame punch on contact instead. Do not slow BANDEJA, VIBORA or GANCHO.
 - Marker: the neon ring and streak in the file; no gold halo, no freeze, in any of the four. Keep the OVERHEADS header, the glosses (the smash, the tray, the viper, the hook) and the four ticks.
 - "Made by AI (background)" in frame for the whole block (12.0 to 20.0); credits footer "Backgrounds and ball effects: Higgsfield (AI-generated)"; no line says the rooftop is the academy's court.
+
+## v6.4 (8 Dec 2026, 05:45 UTC): Dinis on v3.5, retimed (via the owner, ~03:33Z)
+Dinis: "almost perfect ... the rooftop is amazing"; drop the VOLLEYS section; lengthen FOOTWORK by 3 to 5 s so his voice is heard (music ducked). The owner's proposal: V2 0.0 to 2.5 s (POSITION, STEP), then 7.0 to 9.2 s (ENTER, STRIKE), about 4.7 s. Everything from 12.0 to 20.0 and from 27.27 on is unchanged; only 20.0 to 27.27 moves.
+
+| t (s) | What | Notes |
+|---|---|---|
+| 20.0 to 22.27 | **FOOTWORK, part 1:** glass-flash plate 6 for the first 0.5 s, straight into V2 0.0 to about 2.3 s (POSITION, STEP) | card FOOTWORK on the 20.0 hit; kinetic words timed to his voice, not to the music; music ducked under him |
+| 22.27 | Cut on the bass hit | |
+| 22.27 to 25.25 | **FOOTWORK, part 2:** V2 7.0 to 10.0 s (ENTER, STRIKE) | his voice runs through the music's quiet break (24.0 to 25.25), so the duck costs nothing; FOOTWORK is now about 5.25 s |
+| 25.25 | **Shards (plate 7) burst on the return hit over P8**, the smiling portrait, as a celebration: fragments fall around him and are gone by about 26.2 | the shards at 25.25: my call, over P8 (a person, not a court, since VOLLEYS is gone) |
+| 25.25 to 27.27 | **P8 panel** | lower third from 25.5: MARCELO CAPITANI over a smaller gold line CLINICS FOR JUNIORS AND ADULTS; the approved line STRATEGY DEPENDS ON THE OTHERS big from 26.3, with "La strategia dipende dagli altri" beneath |
+| 27.27 | Ball streak from the dark; selling line from about 27.7 | as v6 |
+| 29.27 on | Burst into the logo, 2 s clean hold, credits card, final hit 33.24, black 34.5 | as v6 |
+
+- **VIDEO ANALYSIS (V1) drops out of the main line** because the time is gone: the freed 2 s of VOLLEYS and the 2 s of V1 and the break are now FOOTWORK's 5.25 s plus P8's 2 s. The owner to ask Dinis: keep it dropped, or give V1 1.0 s by taking it from FOOTWORK's part 1. My advice: keep it dropped; FOOTWORK and P8 carry "he teaches" and V1's room is the weakest shot.
+- The clinics line now sits on P8 under his name (it is his own clinics, from his poster), not beside the Rocks Lane line; no date, no venue.
+- Credits and the rest as v6 and v6.1.
