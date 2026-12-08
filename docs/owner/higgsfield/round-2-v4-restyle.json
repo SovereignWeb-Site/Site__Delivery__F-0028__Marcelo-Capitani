@@ -1,0 +1,32 @@
+{
+  "service": "Higgsfield (Dinis's plan)",
+  "quote": "Q2 (docs/owner/quotes.md)",
+  "submitted_utc": "2026-12-08T02:59Z",
+  "asked_by": "Dinis Cruz, cl-2.services.padel-2's session, ~02:57Z: \"Send the video of the 4 types of smashes to Hicksfield. Ask it to change the background, where he is, right? And try to do something special when he hits the ball. So maybe like the ball, when he hits the racket, kind of has some, special glow and flame. And maybe the ball is also a bit more funky. And maybe ask for a couple of variations of that.\"",
+  "input": {
+    "vault": "marcelo-media",
+    "path": "video/marcelo-v4-overheads-lesson.mp4",
+    "higgsfield_media_id": "670af58b-3558-4db2-af55-5a6632500293"
+  },
+  "common": {
+    "model": "seedance_2_5 (requested auto)",
+    "mode": "video_edit",
+    "resolution": "480p",
+    "generate_audio": false,
+    "cost_credits_each": 58
+  },
+  "jobs": [
+    {
+      "index": 1,
+      "job_id": "a1e71b27-cf3e-411d-abe9-d03f922194da",
+      "name": "stadium at night, flaming gold ball",
+      "prompt": "Keep the coach exactly as he is: same person, face, body, clothes, racket and every movement and timing unchanged, and keep the on-screen captions. Replace only the setting: he now plays on a glass-walled padel court inside a huge floodlit stadium arena at night, dark stands, warm gold spotlights and light haze. Make the ball special: a glowing golden ball, and at each moment the racket strikes it the ball ignites with a burst of golden flame and sparks and leaves a short fiery trail. Cinematic, sports trailer look."
+    },
+    {
+      "index": 2,
+      "job_id": "d5f4b302-b972-488a-8c30-860eeb01a95c",
+      "name": "London rooftop at golden hour, electric neon ball",
+      "prompt": "Keep the coach exactly as he is: same person, face, body, clothes, racket and every movement and timing unchanged, and keep the on-screen captions. Replace only the setting: a rooftop padel court at golden hour with the London skyline behind him (the Thames, Tower Bridge and the City towers in soft sunset light). Make the ball funky: an electric neon-yellow ball with a glowing aura, and each time the racket hits it a bright shockwave ring and crackling electric sparks burst from the contact point with a glowing streak behind the ball. Energetic, stylish sports promo look."
+    }
+  ]
+}
