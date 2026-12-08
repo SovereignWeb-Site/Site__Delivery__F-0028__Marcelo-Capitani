@@ -36,3 +36,14 @@ Dinis: "the translations are fine, yes to the clinics card, and just mention the
 - **Clinics card, yes:** put it with VIDEO ANALYSIS at 22.0: two lines, VIDEO ANALYSIS (as built) and beneath it CLINICS FOR JUNIORS AND ADULTS (smaller, gold). Do not put it next to the Rocks Lane line: the clinics poster is for an event in Torino and the Rocks Lane line is a London academy, and no line may say the clinics are at Rocks Lane. No date, no venue.
 - **The academy as now:** the crown and the name, no location, level or programme claims. The credits card's Rocks Lane line stays as "Coach at Rocks Lane Padel Academy, Chiswick, London" (his poster, Dinis yes), as a line about him.
 - **Higgsfield round 2:** see higgsfield-r2-review.md (recommend the London rooftop variant for BANDEJA, VIBORA and GANCHO, with SMASH real; Dinis picks).
+
+## v6.2 (8 Dec 2026, 05:15 UTC): Dinis picked the London rooftop (via the owner, ~03:07Z)
+Dinis: "the london roof top is great ... that one on the right is pretty amazing :)"; he notes GANCHO is repeated in his original video: show each stroke once.
+- **File:** generated/hf-r2-2-v4-london-rooftop-neon.mp4 in the public vault marcelo-media (592x710, 24 fps, same timing as V4).
+- **OVERHEADS block (12.0 to 20.0), each stroke once:**
+  - 12.0 to 14.0 **SMASH, real V4**, half speed, the gold halo and the 0.5 s hold as built (the slow motion needs the 60 fps original).
+  - **14.0: the background transforms** through the gold flash into the rooftop at sunset (Tower Bridge, the neon ring and streak) for **BANDEJA** (14.0 to 16.0), **VIBORA** (16.0 to 18.0, the lift) and **GANCHO** (18.0 to 20.0), taken from the variant at the same source times as V4 (BANDEJA about 7.4 to 8.9 s, VIBORA about 11.0 to 12.45 s, GANCHO about 14.8 to 16.25 s of the file: the GANCHO at the end, not the one at the start). The sequence in the file is GANCHO, SMASH, BANDEJA, VIBORA, GANCHO; our cut uses SMASH (real), BANDEJA, VIBORA and the last GANCHO only.
+  - In the variant the neon ring and streak are the coach's-eye marker: **no gold halo and no freeze there**; the strokes play at normal speed. Keep the OVERHEADS header, the glosses and the four ticks. The halo release on 19.25 becomes the ring fading with the stroke.
+  - Soft at 592x710 upscaled 1.8x: fast cuts, glow and a light grain.
+- **Label and credit:** "Made by AI (background)" in frame while the rooftop shows (14.0 to 20.0); credits footer: "Backgrounds and ball effects: Higgsfield (AI-generated)". No line says the rooftop is the academy's court.
+- Everything else in v6 and v6.1 stands.
