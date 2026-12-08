@@ -32,3 +32,7 @@ These are kept from account cl-8: read them; never write there; anything else fr
 1. Key and area (as your start prompt says).
 2. Director: the treatment draft. Production: a media plan (what we have, what we need from Dinis) and a free-tools render test with placeholder frames.
 3. Send the owner the commits.
+
+## Dinis's answers, 8 Dec 2026 about 03:04 UTC (cl-2.services.padel-2's session)
+- "the translations are fine, yes to the clinics card, and just mention the academy like we are currently doing (I also don't know where it is)".
+- Approved on screen: bandeja (the tray), víbora (the viper), gancho (the hook); POSITION, STEP, ENTER, STRIKE; STRATEGY DEPENDS ON THE OTHERS ("La strategia dipende dagli altri"); a card CLINICS FOR JUNIORS AND ADULTS; tagline "Learn padel from a former world top 20 player"; the academy named with its crown only, no location or level claims.
